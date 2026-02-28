@@ -1,0 +1,152 @@
+/* Evergarden Theme — based on everviolet/palette */
+/* Primary: forest greens / neutral. Purple as accent only. */
+
+/* ── Light mode (default) — Evergarden Summer palette ── */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #2B3034;
+  --md-primary-fg-color--light: #455355;
+  --md-primary-fg-color--dark: #1A2024;
+  --md-primary-bg-color: #F5EFE6;
+  --md-primary-bg-color--light: #F2EAE1;
+
+  --md-accent-fg-color: #A897B8;
+  --md-accent-fg-color--transparent: rgba(168, 151, 184, 0.1);
+  --md-accent-bg-color: #F5EFE6;
+
+  --md-default-fg-color: #2B3034;
+  --md-default-fg-color--light: #455355;
+  --md-default-fg-color--lighter: #576869;
+  --md-default-fg-color--lightest: rgba(43, 48, 52, 0.12);
+  --md-default-bg-color: #F5EFE6;
+  --md-default-bg-color--light: #F2EAE1;
+  --md-default-bg-color--lighter: #EDE8DD;
+  --md-default-bg-color--lightest: #E8DED5;
+
+  --md-code-bg-color: #EDE8DD;
+  --md-code-fg-color: #2B3034;
+
+  --md-typeset-a-color: #A897B8;
+
+  --md-footer-bg-color: #2B3034;
+  --md-footer-bg-color--dark: #232A2E;
+  --md-footer-fg-color: #F5EFE6;
+  --md-footer-fg-color--light: rgba(245, 239, 230, 0.7);
+  --md-footer-fg-color--lighter: rgba(245, 239, 230, 0.4);
+}
+
+/* Override Material's accent with higher specificity for light mode */
+[data-md-color-scheme="default"][data-md-color-accent="deep-purple"] {
+  --md-accent-fg-color: #A897B8;
+  --md-accent-fg-color--transparent: rgba(168, 151, 184, 0.1);
+  --md-typeset-a-color: #A897B8;
+}
+
+/* ── Dark mode (slate) ── */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #F8F9E8;
+  --md-primary-fg-color--light: #B3E3CA;
+  --md-primary-fg-color--dark: #CBE3B3;
+  --md-primary-bg-color: #232A2E;
+  --md-primary-bg-color--light: #2D383C;
+
+  --md-default-fg-color: #F8F9E8;
+  --md-default-fg-color--light: rgba(248, 249, 232, 0.7);
+  --md-default-fg-color--lighter: rgba(248, 249, 232, 0.5);
+  --md-default-fg-color--lightest: rgba(248, 249, 232, 0.12);
+  --md-default-bg-color: #232A2E;
+  --md-default-bg-color--light: #2D383C;
+  --md-default-bg-color--lighter: #374349;
+  --md-default-bg-color--lightest: #414D53;
+
+  --md-code-bg-color: #2D383C;
+  --md-code-fg-color: #F8F9E8;
+
+  --md-typeset-a-color: #D2BDF3;
+
+  --md-footer-bg-color: #1A2024;
+  --md-footer-bg-color--dark: #141A1D;
+  --md-footer-fg-color: #F8F9E8;
+  --md-footer-fg-color--light: rgba(248, 249, 232, 0.7);
+  --md-footer-fg-color--lighter: rgba(248, 249, 232, 0.4);
+}
+
+/* Override Material's accent with higher specificity to ensure purple wins */
+[data-md-color-scheme="slate"][data-md-color-accent="purple"] {
+  --md-accent-fg-color: #D2BDF3;
+  --md-accent-fg-color--transparent: rgba(210, 189, 243, 0.1);
+  --md-accent-bg-color: #232A2E;
+  --md-typeset-a-color: #D2BDF3;
+}
+
+/* ── Header — lighter surface in dark mode so it doesn't blend with body ── */
+[data-md-color-scheme="slate"] .md-header {
+  background: #374349;
+}
+
+[data-md-color-scheme="slate"] .md-tabs {
+  background: #374349;
+}
+
+[data-md-color-scheme="default"] .md-header {
+  background: #2B3034;
+}
+
+/* ── Tabs styling ── */
+.md-tabs {
+  font-weight: 500;
+}
+
+[data-md-color-scheme="slate"] .md-tabs__link {
+  color: rgba(248, 249, 232, 0.7);
+}
+
+[data-md-color-scheme="slate"] .md-tabs__link:hover,
+[data-md-color-scheme="slate"] .md-tabs__link--active {
+  color: #D2BDF3;
+}
+
+/* Ensure header title + icons are bright in dark mode */
+[data-md-color-scheme="slate"] .md-header__topic,
+[data-md-color-scheme="slate"] .md-header__title,
+[data-md-color-scheme="slate"] .md-header-nav__button,
+[data-md-color-scheme="slate"] .md-header .md-icon,
+[data-md-color-scheme="slate"] .md-search__icon {
+  color: #F8F9E8;
+}
+
+[data-md-color-scheme="default"] .md-tabs__link:hover,
+[data-md-color-scheme="default"] .md-tabs__link--active {
+  color: #D2BDF3;
+}
+
+/* ── Admonition accent colors (Evergarden palette) ── */
+[data-md-color-scheme="slate"] .md-typeset .admonition,
+[data-md-color-scheme="slate"] .md-typeset details {
+  border-color: #B3E3CA;
+}
+
+/* ── Cards grid styling ── */
+.md-typeset .grid.cards > ul > li {
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li {
+  border-color: #374349;
+  background-color: #2D383C;
+}
+
+[data-md-color-scheme="default"] .md-typeset .grid.cards > ul > li {
+  border-color: #E8DED5;
+  background-color: #F2EAE1;
+}
+
+/* ── Search bar styling ── */
+[data-md-color-scheme="slate"] .md-search__input {
+  background-color: #2D383C;
+}

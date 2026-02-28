@@ -1,0 +1,11 @@
+# MkDocs build output
+site/
+
+# Python virtual environment
+.venv/
+
+# Copied doc sections (built from sibling repos by build-docs.sh, not committed)
+# Add your section directories here — they match SECTION_DIR in docs.conf
+docs/api/
+docs/frontend/
+docs/infra/
